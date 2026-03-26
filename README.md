@@ -1,41 +1,16 @@
-# HEXASHIELD: AI-Assisted Penetration Testing Platform
+# React + Vite
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-**HexaShield** is a professional, research-grade cybersecurity platform designed for advanced threat analysis and ethical penetration testing. Developed as a graduation project, it integrates AI-driven vulnerability intelligence with modern web architecture to provide a comprehensive security operations center (SOC) experience.
+Currently, two official plugins are available:
 
-## 🚀 Key Features
-- **AI-Driven Analysis**: Automated vulnerability explanations and remediation advice using LLM-inspired logic.
-- **Full-Stack Persistence**: Real-time data tracking via FastAPI and SQLite.
-- **Dynamic Threat Mapping**: Interactive attack path visualization based on live scan findings.
-- **Role-Based Access**: Secure JWT-based authentication for Administrators, Analysts, and Students.
-- **Professional Reporting**: On-demand HTML/JSON report generation following industry standards.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## 🛠️ Tech Stack
-- **Frontend**: React (Vite), TailwindCSS, Chart.js, Lucide-React.
-- **Backend**: FastAPI (Python), SQLAlchemy, JWT, Bcrypt.
-- **Methodologies**: OWASP Top 10, NIST CSF, MITRE ATT&CK.
+## React Compiler
 
-## 📦 Quick Start
-Ensure you have Docker installed, then run:
-```bash
-docker-compose up --build
-```
-Access the platform at `http://localhost:5173`.  
-Default Admin Credentials: `admin` / `admin123`.
+The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
 
-## 📂 Project Structure
-- `/backend`: FastAPI service layer and security engines.
-- `/frontend`: React dashboard and visualization components.
-- `/docs`: Installation, API Reference, and Presentation Guides.
-- `docker-compose.yml`: Full system orchestration.
+## Expanding the ESLint configuration
 
-## 📄 Documentation
-- [Installation Guide](docs/installation.md)
-- [API Documentation](docs/api_documentation.md)
-- [Project Walkthrough](brain/fdb9a8c8-e37e-4fca-a58f-ebb3929dabad/walkthrough.md)
-
----
-*Created as a University Graduation Project in Cybersecurity.*
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
